@@ -1,0 +1,441 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biglands Bakery - Southampton's Oldest Artisan Bakery | Fresh Breads & Cakes</title>
+    <meta name="description" content="Biglands Bakery - Southampton's oldest bakery since the 1800s. SALSA accredited with 5-star hygiene rating. Fresh artisan breads, celebration cakes, and traditional baked goods.">
+    <meta name="keywords" content="bakery, Southampton, artisan bread, celebration cakes, wedding cakes, fresh baked goods, SALSA accredited">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Bakery",
+        "name": "Biglands Bakery",
+        "description": "Southampton's oldest bakery serving fresh artisan breads and celebration cakes since the 1800s",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "120 St Mary St",
+            "addressLocality": "Southampton",
+            "postalCode": "SO14 1PG",
+            "addressCountry": "UK"
+        },
+        "telephone": "023 8033 3652",
+        "openingHours": ["Mo-Fr 08:30-14:00"],
+        "foundingDate": "1800s"
+    }
+    </script>
+    
+    <!-- Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'GA_MEASUREMENT_ID');
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <div class="logo">
+                        <i class="fas fa-wheat-awn"></i>
+                        <span class="logo-text">Biglands Bakery</span>
+                    </div>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-toggle" id="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <img src="images/Bakery outside.jpg" alt="Biglands Bakery storefront">
+            </div>
+            <div class="hero-slide">
+                <img src="images/Bakery back in the day.jpg" alt="Biglands Bakery heritage">
+            </div>
+            <div class="hero-slide">
+                <img src="images/bread.jpg" alt="Fresh artisan bread">
+            </div>
+            <div class="hero-slide">
+                <img src="images/cakes in window.jpg" alt="Celebration cakes display">
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text-container">
+                <h1 class="hero-title animate-text">Southampton's Oldest Bakery</h1>
+                <p class="hero-subtitle animate-text">Serving fresh artisan breads, celebration cakes, and traditional baked goods since the 1800s. SALSA accredited with 5-star food hygiene rating.</p>
+                <div class="hero-buttons animate-text">
+                    <a href="services.html" class="btn btn-primary">View Our Products</a>
+                    <a href="contact.html" class="btn btn-secondary">Order Now</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-indicators">
+            <span class="indicator active" data-slide="0"></span>
+            <span class="indicator" data-slide="1"></span>
+            <span class="indicator" data-slide="2"></span>
+            <span class="indicator" data-slide="3"></span>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item animate-counter">
+                    <div class="stat-number" data-target="200">0</div>
+                    <div class="stat-label">Years of Heritage</div>
+                </div>
+                <div class="stat-item animate-counter">
+                    <div class="stat-number" data-target="5">0</div>
+                    <div class="stat-label">Star Hygiene Rating</div>
+                </div>
+                <div class="stat-item animate-counter">
+                    <div class="stat-number" data-target="1000">0</div>
+                    <div class="stat-label">Happy Customers</div>
+                </div>
+                <div class="stat-item animate-counter">
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Daily Fresh Products</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="services-overview section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Our Specialties</h2>
+                <p class="section-subtitle">Crafted with love, baked with tradition</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal-animation">
+                    <div class="service-image">
+                        <img src="images/bread.jpg" alt="Artisan Breads" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <h3>Artisan Breads</h3>
+                        <p>Handcrafted daily using traditional methods and finest ingredients. From sourdough to specialty loaves.</p>
+                        <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="service-card reveal-animation">
+                    <div class="service-image">
+                        <img src="images/wedding cake.jpg" alt="Celebration Cakes" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <h3>Celebration Cakes</h3>
+                        <p>Custom wedding cakes, birthday cakes, and special occasion treats designed to make your moments memorable.</p>
+                        <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="service-card reveal-animation">
+                    <div class="service-image">
+                        <img src="images/donuts.jpg" alt="Fresh Pastries" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <h3>Fresh Pastries</h3>
+                        <p>Delicious donuts, croissants, and pastries made fresh every morning. Perfect with your morning coffee.</p>
+                        <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Heritage Section -->
+    <section class="heritage-showcase section-padding">
+        <div class="container">
+            <div class="heritage-showcase-content">
+                <div class="heritage-showcase-text">
+                    <h2 class="section-title">Our Heritage</h2>
+                    <p class="lead">Over two centuries of continuous operation have made us Southampton's most trusted bakery.</p>
+                    <p>Since the 1800s, our family recipes and traditional methods have been carefully preserved and passed down through generations. What started as a small neighborhood bakery has grown into an institution, but our commitment to quality and community has never wavered.</p>
+                    <div class="heritage-stats">
+                        <div class="heritage-stat">
+                            <span class="stat-number">200+</span>
+                            <span class="stat-label">Years in Business</span>
+                        </div>
+                        <div class="heritage-stat">
+                            <span class="stat-number">6</span>
+                            <span class="stat-label">Generations Served</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="heritage-showcase-image reveal-animation">
+                    <img src="images/Bakery back in the day.jpg" alt="Historical Biglands Bakery">
+                    <div class="image-overlay">
+                        <span>Biglands Bakery in the early 1900s</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fresh Daily Section -->
+    <section class="fresh-daily section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Fresh Daily</h2>
+                <p class="section-subtitle">Every morning brings new possibilities</p>
+            </div>
+            <div class="fresh-daily-grid">
+                <div class="fresh-item reveal-animation">
+                    <div class="fresh-icon">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <h3>4:30 AM</h3>
+                    <p>Our bakers arrive early to begin the day's production, ensuring everything is fresh for opening.</p>
+                </div>
+                <div class="fresh-item reveal-animation">
+                    <div class="fresh-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>6:00 AM</h3>
+                    <p>Ovens are fired up and the first batches of bread begin their journey to golden perfection.</p>
+                </div>
+                <div class="fresh-item reveal-animation">
+                    <div class="fresh-icon">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+                    <h3>8:30 AM</h3>
+                    <p>Fresh bread, pastries, and donuts are ready when we open our doors to the community.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Favorites Section -->
+    <section class="community-favorites section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Community Favorites</h2>
+                <p class="section-subtitle">The products our customers love most</p>
+            </div>
+            <div class="favorites-grid">
+                <div class="favorite-item reveal-animation">
+                    <div class="favorite-image">
+                        <img src="images/bread.jpg" alt="Traditional Sourdough">
+                    </div>
+                    <div class="favorite-content">
+                        <h3>Traditional Sourdough</h3>
+                        <p>Our century-old starter creates the perfect tang and texture that customers have loved for generations.</p>
+                        <div class="favorite-badge">Best Seller</div>
+                    </div>
+                </div>
+                <div class="favorite-item reveal-animation">
+                    <div class="favorite-image">
+                        <img src="images/donuts.jpg" alt="Fresh Donuts">
+                    </div>
+                    <div class="favorite-content">
+                        <h3>Hand-glazed Donuts</h3>
+                        <p>Made fresh every morning and hand-glazed to perfection - the perfect treat with your morning coffee.</p>
+                        <div class="favorite-badge">Local Favorite</div>
+                    </div>
+                </div>
+                <div class="favorite-item reveal-animation">
+                    <div class="favorite-image">
+                        <img src="images/wedding cake.jpg" alt="Wedding Cakes">
+                    </div>
+                    <div class="favorite-content">
+                        <h3>Custom Wedding Cakes</h3>
+                        <p>Elegant, personalized wedding cakes that make your special day even more memorable.</p>
+                        <div class="favorite-badge">Signature Service</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quality Promise Section -->
+    <section class="quality-promise-home section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Our Quality Promise</h2>
+                <p class="section-subtitle">Standards that have never compromised</p>
+            </div>
+            <div class="promise-grid">
+                <div class="promise-item reveal-animation">
+                    <div class="promise-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Premium Ingredients</h3>
+                    <p>Only the finest flour, butter, and ingredients make it into our recipes.</p>
+                </div>
+                <div class="promise-item reveal-animation">
+                    <div class="promise-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Traditional Time</h3>
+                    <p>We never rush the process - good bread takes time to develop proper flavor.</p>
+                </div>
+                <div class="promise-item reveal-animation">
+                    <div class="promise-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>SALSA Certified</h3>
+                    <p>Maintaining the highest food safety standards with official accreditation.</p>
+                </div>
+                <div class="promise-item reveal-animation">
+                    <div class="promise-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>5-Star Hygiene</h3>
+                    <p>Consistently rated the highest level for cleanliness and food safety.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">What Our Customers Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal-animation">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The best bakery in Southampton! Their sourdough is absolutely incredible, and the wedding cake they made for us was perfect."</p>
+                    <div class="testimonial-author">- Sarah & James</div>
+                </div>
+                <div class="testimonial-card reveal-animation">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Been coming here for 20 years. The quality never disappoints and the staff are so friendly. True Southampton institution!"</p>
+                    <div class="testimonial-author">- Margaret Thompson</div>
+                </div>
+                <div class="testimonial-card reveal-animation">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Amazing fresh bread every morning. The heritage and tradition really shows in every bite. Highly recommended!"</p>
+                    <div class="testimonial-author">- David Miller</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta section-padding">
+        <div class="container">
+            <div class="cta-content text-center">
+                <h2 class="cta-title">Ready to Order?</h2>
+                <p class="cta-text">Contact us today to place your order or visit us at our Southampton location</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-lg">Contact Us</a>
+                    <a href="tel:02380333652" class="btn btn-secondary btn-lg">Call Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-wheat-awn"></i>
+                        <span>Biglands Bakery</span>
+                    </div>
+                    <p class="footer-description">Southampton's oldest bakery, serving the community with fresh baked goods since the 1800s.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 120 St Mary St, Southampton SO14 1PG, UK</p>
+                        <p><i class="fas fa-phone"></i> 023 8033 3652</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 8:30 AM - 2:00 PM</p>
+                        <p><i class="fas fa-clock"></i> Sat-Sun: Closed</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                    <div class="footer-badge">
+                        <div class="badge">
+                            <span class="badge-text">SALSA Accredited</span>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Biglands Bakery. All rights reserved. Established in the 1800s.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'YOUR_PIXEL_ID');
+    fbq('track', 'PageView');
+    </script>
+</body>
+</html>

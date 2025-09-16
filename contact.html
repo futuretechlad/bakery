@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Biglands Bakery - Order Fresh Breads & Cakes in Southampton</title>
+    <meta name="description" content="Contact Biglands Bakery for fresh breads, celebration cakes, and custom orders. Visit us at 120 St Mary St, Southampton or call 023 8033 3652. Open Mon-Fri 8:30 AM - 2:00 PM.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/banner-fix.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <div class="logo">
+                        <i class="fas fa-wheat-awn"></i>
+                        <span class="logo-text">Biglands Bakery</span>
+                    </div>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+                <div class="nav-toggle" id="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header banner-header" id="contact-banner">
+        <div class="container">
+            <div class="page-header-content text-center">
+                <h1 class="page-title">Contact Us</h1>
+                <p class="page-subtitle">Get in touch for orders, questions, or to plan your next celebration</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info Section -->
+    <section class="contact-info-section section-padding">
+        <div class="container">
+            <div class="contact-info-grid">
+                <div class="contact-card reveal-animation">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Visit Our Bakery</h3>
+                    <div class="contact-details">
+                        <p>120 St Mary St</p>
+                        <p>Southampton SO14 1PG</p>
+                        <p>United Kingdom</p>
+                    </div>
+                    <a href="https://maps.google.com/?q=120+St+Mary+St,+Southampton+SO14+1PG,+UK" class="contact-link" target="_blank">Get Directions</a>
+                </div>
+                
+                <div class="contact-card reveal-animation">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Call Us</h3>
+                    <div class="contact-details">
+                        <p class="phone-number">023 8033 3652</p>
+                        <p>For orders and inquiries</p>
+                    </div>
+                    <a href="tel:02380333652" class="contact-link">Call Now</a>
+                </div>
+                
+                <div class="contact-card reveal-animation">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Opening Hours</h3>
+                    <div class="contact-details opening-hours">
+                        <div class="hours-row">
+                            <span class="day">Monday - Friday</span>
+                            <span class="time">8:30 AM - 2:00 PM</span>
+                        </div>
+                        <div class="hours-row weekend">
+                            <span class="day">Saturday - Sunday</span>
+                            <span class="time">Closed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-form-section section-padding bg-light">
+        <div class="container">
+            <div class="contact-form-content">
+                <div class="form-intro">
+                    <h2 class="section-title">Send Us a Message</h2>
+                    <p class="section-subtitle">Whether you're planning a special event or have questions about our products, we'd love to hear from you.</p>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Please select a subject</option>
+                                <option value="general-inquiry">General Inquiry</option>
+                                <option value="wedding-cake">Wedding Cake Order</option>
+                                <option value="birthday-cake">Birthday Cake Order</option>
+                                <option value="custom-order">Custom Order</option>
+                                <option value="complaint">Complaint</option>
+                                <option value="compliment">Compliment</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="eventDate">Event Date (if applicable)</label>
+                            <input type="date" id="eventDate" name="eventDate">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Tell us about your order, questions, or how we can help you..."></textarea>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                <span class="checkbox-custom"></span>
+                                I would like to receive updates about special offers and new products
+                            </label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary btn-lg btn-full">Send Message</button>
+                        </div>
+                        
+                        <div class="form-note">
+                            <p><i class="fas fa-info-circle"></i> We typically respond within 24 hours. For urgent orders, please call us directly.</p>
+                        </div>
+                    </form>
+                    
+                    <div id="form-success" class="form-message success-message" style="display: none;">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Thank You!</h3>
+                        <p>Your message has been sent successfully. We'll get back to you within 24 hours.</p>
+                    </div>
+                    
+                    <div id="form-error" class="form-message error-message" style="display: none;">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h3>Oops!</h3>
+                        <p>There was an error sending your message. Please try again or call us directly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Find Us</h2>
+                <p class="section-subtitle">Located in the heart of Southampton</p>
+            </div>
+            <div class="map-wrapper">
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2519.8234567890123!2d-1.4043!3d50.9094!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48745d8b1234567%3A0x987654321!2s120%20St%20Mary%20St%2C%20Southampton%20SO14%201PG%2C%20UK!5e0!3m2!1sen!2sus!4v1234567890123"
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Biglands Bakery Location">
+                    </iframe>
+                </div>
+                <div class="map-info">
+                    <div class="map-details">
+                        <h3>Easy to Find</h3>
+                        <p>We're conveniently located on St Mary Street in Southampton city center, easily accessible by car or public transport.</p>
+                        
+                        <div class="transport-info">
+                            <div class="transport-item">
+                                <i class="fas fa-car"></i>
+                                <div>
+                                    <h4>By Car</h4>
+                                    <p>Limited street parking available. Public car parks nearby.</p>
+                                </div>
+                            </div>
+                            <div class="transport-item">
+                                <i class="fas fa-bus"></i>
+                                <div>
+                                    <h4>By Bus</h4>
+                                    <p>Multiple bus routes stop nearby. Check local transport for schedules.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <a href="https://maps.google.com/?q=120+St+Mary+St,+Southampton+SO14+1PG,+UK" class="btn btn-outline" target="_blank">
+                            <i class="fas fa-directions"></i> Get Directions
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Quick answers to common questions</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How far in advance should I order a custom cake?</h3>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>For custom cakes, we recommend ordering at least 48-72 hours in advance. For wedding cakes or large orders, please allow 1-2 weeks notice to ensure we can accommodate your specific requirements.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you offer delivery services?</h3>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Currently, we operate on a collection-only basis from our Southampton bakery. However, for large orders or special occasions, please contact us to discuss possible arrangements.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What are your most popular products?</h3>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our traditional sourdough bread, fresh donuts, and custom celebration cakes are customer favorites. Many customers also love our seasonal specialties and daily fresh pastries.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you cater to dietary requirements?</h3>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We can accommodate various dietary requirements including gluten-free, dairy-free, and sugar-free options. Please discuss your needs with us when placing your order so we can ensure the best solution.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I see examples of your previous work?</h3>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! Visit our bakery to see our display cases and current work, or follow us on social media for regular updates of our latest creations and seasonal offerings.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-wheat-awn"></i>
+                        <span>Biglands Bakery</span>
+                    </div>
+                    <p class="footer-description">Southampton's oldest bakery, serving the community with fresh baked goods since the 1800s.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 120 St Mary St, Southampton SO14 1PG, UK</p>
+                        <p><i class="fas fa-phone"></i> 023 8033 3652</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 8:30 AM - 2:00 PM</p>
+                        <p><i class="fas fa-clock"></i> Sat-Sun: Closed</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                    <div class="footer-badge">
+                        <div class="badge">
+                            <span class="badge-text">SALSA Accredited</span>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Biglands Bakery. All rights reserved. Established in the 1800s.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
